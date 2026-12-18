@@ -1,71 +1,219 @@
 [
   {
-    "title": "LoomApp",
-    "coverColor": "cover-blue",
-    "shortTitle": "LoomApp",
-    "githubLink": "https://github.com/LoomProject/loom",
+    "id": "shaheq",
+    "featured": true,
+    "category": "production",
+    "badge": {
+      "en": "Production • Remote",
+      "ar": "إنتاج فعلي • عن بُعد"
+    },
+    "title": {
+      "en": "Shaheq Platform",
+      "ar": "منصة شاهق (Shaheq)"
+    },
+    "subtitle": {
+      "en": "Adventure Tourism & Booking System",
+      "ar": "نظام حجوزات وسياحة مغامرات"
+    },
+    "description": {
+      "en": "Owned the complete technical lifecycle of a live booking and tourism platform. Built backend logic and administrative dashboards with Laravel and Laravel Nova, managed database operations, integrated electronic payment gateways and automated WhatsApp transactional notifications, and handled production deployments and bilingual SEO.",
+      "ar": "تولّيت دورة الحياة التقنية الكاملة لمنصة حجوزات وسياحة عاملة في بيئة الإنتاج. طوّرت منطق الخلفية ولوحات الإدارة عبر Laravel و Laravel Nova، وأدرت قواعد البيانات، وربطت بوابات الدفع الإلكتروني وإشعارات واتساب الآلية، مع إدارة النشر على الخادم وتحسين محركات البحث ثنائي اللغة واستقرار المنصة."
+    },
+    "tags": ["Laravel", "Laravel Nova", "MySQL", "Payment Gateways", "WhatsApp API", "SEO"],
+    "websiteLink": "https://shaheq.cloud/",
+    "githubLink": "https://github.com/shaheq2026/shaheq_website"
+  },
+  {
+    "id": "taknikat",
+    "featured": true,
+    "category": "production",
+    "badge": {
+      "en": "Production • Remote",
+      "ar": "إنتاج فعلي • عن بُعد"
+    },
+    "title": {
+      "en": "Taknikat Platform",
+      "ar": "منصة تقنيات (Taknikat)"
+    },
+    "subtitle": {
+      "en": "Web & Mobile Ecosystem",
+      "ar": "منظومة ويب وتطبيق موبايل"
+    },
+    "description": {
+      "en": "Developed, maintained, and managed both the web platform and mobile application, ensuring reliable API communication and real-time data synchronization. Delivered features end-to-end across the stack, improved UI/UX responsiveness, and resolved production issues.",
+      "ar": "طوّرت وأدرت منصة الويب وتطبيق الموبايل مع ضمان موثوقية التواصل عبر الـ API والمزامنة الفورية للبيانات. نفّذت الميزات عبر كامل الطبقات البرمجية، وحسّنت استجابة الواجهات وتجربة المستخدم، وعالجت أعطال بيئة الإنتاج."
+    },
+    "tags": ["Full-Stack", "Mobile App", "REST APIs", "Real-Time Sync", "JavaScript"],
+    "githubLink": "https://github.com/12Ahm-webSite/Tknikat-main"
+  },
+  {
+    "id": "odoo-erp",
+    "featured": true,
+    "category": "erp",
+    "badge": {
+      "en": "ERP Engineering • 2026",
+      "ar": "تطوير أنظمة ERP • 2026"
+    },
+    "title": {
+      "en": "Odoo 17 Custom Modules & Maintenance",
+      "ar": "وحدات Odoo 17 المخصصة ونظام الصيانة"
+    },
+    "subtitle": {
+      "en": "Custom ERP Modules & Asset Tracking",
+      "ar": "وحدات ERP وتتبع صيانة الأصول والمعدات"
+    },
+    "description": {
+      "en": "Built and customized Odoo 17 modules using Python, Odoo ORM, custom Models, and XML Views, including an equipment and asset maintenance tracking module. Integrated external systems via XML-RPC and JSON-RPC interfaces and containerized development environments with Docker and CI/CD workflows.",
+      "ar": "بنيت وخصصت وحدات Odoo 17 باستخدام Python و Odoo ORM والنماذج المخصصة و XML Views، بما في ذلك وحدة لتتبع صيانة المعدات والأصول. ربطت الأنظمة الخارجية عبر XML-RPC و JSON-RPC، وجهّزت بيئات التطوير بالحاويات عبر Docker ومسارات CI/CD."
+    },
+    "tags": ["Odoo 17", "Python", "Odoo ORM", "XML-RPC / JSON-RPC", "Docker", "CI/CD"],
+    "githubLink": "https://github.com/12Ahm-webSite/odoo-dev",
+    "secondaryLink": {
+      "label": {
+        "en": "Maintenance Module",
+        "ar": "مستودع الصيانة"
+      },
+      "url": "https://github.com/12Ahm-webSite/maintenance"
+    }
+  },
+  {
+    "id": "loomapp",
+    "featured": true,
+    "category": "fullstack",
+    "badge": {
+      "en": "Graduation Project • 2025–2026",
+      "ar": "مشروع التخرج • 2025–2026"
+    },
+    "title": {
+      "en": "LoomApp",
+      "ar": "منصة LoomApp"
+    },
+    "subtitle": {
+      "en": "Developer Team-Formation Platform",
+      "ar": "منصة لتكوين فرق المطورين وإدارة المهام"
+    },
+    "description": {
+      "en": "Engineered a full-stack team-matching platform with Django, PostgreSQL, and React JS featuring task management, real-time chat, role-based access control (RBAC), and star-rating profiles.",
+      "ar": "طوّرت منصة متكاملة لتكوين فرق المطورين باستخدام Django و PostgreSQL و React JS، تتضمن إدارة المهام، والمحادثة الفورية، والتحكم بالصلاحيات حسب الدور (RBAC)، وملفات تعريف بنظام التقييم."
+    },
+    "tags": ["Django", "PostgreSQL", "React JS", "RBAC", "Real-Time Chat"],
     "websiteLink": "https://loom-weg1.onrender.com/",
-    "description": "منصة ويب متكاملة كـمشروع تخرج، وتضم نظام تسجيل دخول، صلاحيات حسب الدور، وإدارة الملف الشخصي، مع نظام تقييم نجوم وعرض شرطي حسب الحالة.",
-    "tags": ["Django", "Python", "HTML/CSS", "PostgreSQL"]
+    "githubLink": "https://github.com/LoomProject/loom"
   },
   {
-    "title": "Tknikat Main",
-    "coverColor": "cover-violet",
-    "shortTitle": "Tknikat",
-    "githubLink": "https://github.com/12Ahm-webSite/Tknikat-main",
-    "description": "مشروع قيد التطوير يركز على واجهة حديثة، أقسام متجاوبة، وتصميم موجه نحو المنتج بلمسة احترافية أكثر.",
-    "tags": ["Frontend", "UI/UX", "Responsive", "JavaScript"]
+    "id": "seedlens",
+    "featured": true,
+    "category": "independent",
+    "badge": {
+      "en": "Independent Project • WASM",
+      "ar": "مشروع مستقل • WebAssembly"
+    },
+    "title": {
+      "en": "SeedLens",
+      "ar": "منصة SeedLens"
+    },
+    "subtitle": {
+      "en": "Minecraft Seed Search & Analysis Engine",
+      "ar": "محرك بحث وتحليل بذور ماينكرافت"
+    },
+    "description": {
+      "en": "Independent web platform bridging a native C/Cubiomes seed analysis engine compiled to WebAssembly with a Next.js frontend, enabling high-speed client-side world generation analysis directly in the browser.",
+      "ar": "مشروع مستقل يربط محرك تحليل البذور الأصلي المكتوب بلغة C و Cubiomes والمُصرّف إلى WebAssembly مع واجهة Next.js، مما يتيح تحليل وتوليد العوالم بسرعة عالية مباشرة داخل المتصفح."
+    },
+    "tags": ["C", "Cubiomes", "WebAssembly", "Next.js", "TypeScript"],
+    "websiteLink": "https://seedlens.is-cool.dev/"
   },
   {
-    "title": "Tknikat",
-    "coverColor": "cover-indigo",
-    "shortTitle": "Tknikat",
-    "githubLink": "https://github.com/12Ahm-webSite/Tknikat",
-    "description": "مشروع ويب متنامي يركز على تصميم مرتب، مكونات قابلة لإعادة الاستخدام، وتجربة مستخدم أولى على الهاتف بشكل أكثر دقة.",
-    "tags": ["Web App", "Responsive", "Design", "JavaScript"]
+    "id": "athran",
+    "featured": true,
+    "category": "independent",
+    "badge": {
+      "en": "Independent Project • Ongoing",
+      "ar": "مشروع مستقل • قيد التطوير"
+    },
+    "title": {
+      "en": "ATHRAN: Ashes of the First Empire",
+      "ar": "ATHRAN: Ashes of the First Empire"
+    },
+    "subtitle": {
+      "en": "3D Tactical Chess-Inspired Game",
+      "ar": "لعبة تكتيكية ثلاثية الأبعاد مستوحاة من الشطرنج"
+    },
+    "description": {
+      "en": "Ongoing independent 3D tactical game built with Godot and Blender. Focused on turn-based tactical gameplay systems, grid/state architecture, 3D asset integration, and independent game engineering.",
+      "ar": "مشروع لعبة تكتيكية ثلاثية الأبعاد قيد التطوير باستخدام Godot و Blender، مع تركيز على أنظمة اللعب التكتيكي القائم على الأدوار، وهيكلة الحالات، ودمج الأصول ثلاثية الأبعاد."
+    },
+    "tags": ["Godot", "Blender", "3D", "Tactical Systems", "Game Engineering"]
   },
   {
-    "title": "Shaheq Website",
-    "coverColor": "cover-teal",
-    "shortTitle": "Shaheq",
-    "githubLink": "https://github.com/shaheq2026/shaheq_website",
-    "websiteLink": "https://shaheq.cloud/",
-    "description": "موقع شخصي حديث تم تطويره باستخدام تصميم متوازن، هيكل محتوى واضح، واستجابة ممتازة عبر الأجهزة المختلفة.",
-    "tags": ["HTML", "CSS", "JavaScript", "Portfolio"]
+    "id": "destini",
+    "featured": false,
+    "category": "fullstack",
+    "badge": {
+      "en": "Mobile App • Flutter",
+      "ar": "تطبيق موبايل • Flutter"
+    },
+    "title": {
+      "en": "Destini",
+      "ar": "تطبيق Destini"
+    },
+    "subtitle": {
+      "en": "Bilingual Interactive Story App",
+      "ar": "تطبيق قصة تفاعلية ثنائي اللغة"
+    },
+    "description": {
+      "en": "Interactive branching narrative mobile application featuring 7 distinct endings and full Arabic/English localization managed via Riverpod state and locale providers.",
+      "ar": "تطبيق موبايل تفاعلي بقصة متفرعة يحتوي على 7 نهايات مختلفة، مع دعم كامل للغتين العربية والإنجليزية وإدارة الحالة عبر Riverpod."
+    },
+    "tags": ["Flutter", "Dart", "Riverpod", "i18n"],
+    "githubLink": "https://github.com/12Ahm-webSite/destini_starting_master"
   },
   {
-    "title": "Nova",
-    "coverColor": "cover-indigo",
-    "shortTitle": "Nova",
-    "githubLink": "https://github.com/12Ahm-webSite/Nova",
-    "websiteLink": "https://shaheq.cloud/",
-    "description": "تصميم وتطوير موقع سريع الاستجابة بتصميم حديث، مع استخدام تقنيات متقدمة في HTML و CSS و JavaScript.",
-    "tags": ["HTML", "CSS", "JavaScript"]
-  },
-  {
-    "title": "Destini",
-    "coverColor": "cover-rose",
-    "shortTitle": "Destini App",
-    "githubLink": "https://github.com/12Ahm-webSite/destini_starting_master",
-    "description": "لعبة قصة تفاعلية تحتوي على 7 نهايات مختلفة، مع دعم ثنائي اللغة عربي/إنجليزي باستخدام locale providers.",
-    "tags": ["Flutter", "Dart", "Riverpod"]
-  },
-  {
-    "title": "Glam",
-    "coverColor": "cover-rose",
-    "shortTitle": "Glam",
-    "githubLink": "https://github.com/12Ahm-webSite/GLAM-end",
-    "websiteLink": "https://glam-end.vercel.app/",
-    "description": "موقع مشاركة أزياء حديث، يعرض الشعار والزرّات الأساسية مثل تسجيل الدخول، إنشاء حساب، ومتابعة كضيف، مع واجهة بسيطة وحديثة وسهلة الاستخدام.",
-    "tags": ["JavaScript", "HTML/CSS"]
-  },
-  {
-    "title": "Book",
-    "coverColor": "cover-indigo",
-    "shortTitle": "Book story",
-    "githubLink": "https://github.com/12Ahm-webSite/Book",
+    "id": "book-library",
+    "featured": false,
+    "category": "fullstack",
+    "badge": {
+      "en": "Web App",
+      "ar": "تطبيق ويب"
+    },
+    "title": {
+      "en": "Book Story",
+      "ar": "منصة Book Story"
+    },
+    "subtitle": {
+      "en": "Interactive Digital & Audio Library",
+      "ar": "مكتبة رقمية وصوتية تفاعلية"
+    },
+    "description": {
+      "en": "Interactive digital library web application allowing users to browse books, listen to audiobooks, and manage reading lists and personal library views.",
+      "ar": "مكتبة إلكترونية تفاعلية تتيح للمستخدم تصفح الكتب والاستماع إلى الكتب الصوتية وإدارة الحساب والمكتبة الشخصية عبر واجهة حديثة."
+    },
+    "tags": ["JavaScript", "HTML5", "CSS3"],
     "websiteLink": "https://book-gamma-wine.vercel.app/",
-    "description": "مكتبة إلكترونية تفاعلية يتيح للمستخدم تصفح الكتب والاستماع إلى الكتب الصوتية وإدارة الحسابات والاهتمامات عبر واجهة حديثة. المشروع يتضمن صفحات للكتب والاستماع للحساب الشخصي والمكتبة.",
-    "tags": ["JavaScript", "HTML/CSS"]
+    "githubLink": "https://github.com/12Ahm-webSite/Book"
+  },
+  {
+    "id": "glam",
+    "featured": false,
+    "category": "fullstack",
+    "badge": {
+      "en": "Web UI",
+      "ar": "واجهة ويب"
+    },
+    "title": {
+      "en": "Glam",
+      "ar": "منصة Glam"
+    },
+    "subtitle": {
+      "en": "Fashion Sharing Interface",
+      "ar": "واجهة منصة مشاركة أزياء"
+    },
+    "description": {
+      "en": "Responsive fashion-sharing web interface with clean onboarding flows including sign-in, registration, and guest browsing.",
+      "ar": "واجهة ويب متجاوبة لمشاركة الأزياء تتضمن مسارات تسجيل الدخول وإنشاء الحساب والتصفح كضيف بتصميم مبسط."
+    },
+    "tags": ["JavaScript", "HTML5", "CSS3"],
+    "websiteLink": "https://glam-end.vercel.app/",
+    "githubLink": "https://github.com/12Ahm-webSite/GLAM-end"
   }
 ]

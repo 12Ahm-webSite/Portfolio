@@ -1,112 +1,128 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="استكشف مشاريع أحمد علي الكمال، بما فيها منصات ويب، تطبيقات موبايل، ومشاريع تفاعلية ثلاثية الأبعاد.">
+    <meta name="description" content="Selected engineering projects by Ahmed Ali Al-Kamal: live production platforms, Odoo 17 ERP modules, SeedLens (C/WebAssembly), and ATHRAN (Godot 3D).">
 
-    <!-- Open Graph / Facebook -->
+    <!-- Canonical & Open Graph -->
+    <link rel="canonical" href="https://ahmad-alkmal.is-a-fullstack.dev/projects.html">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://ahmedalkamal.dev/projects.html">
-    <meta property="og:title" content="المشاريع | محفظة أحمد علي الكمال">
-    <meta property="og:description" content="استكشف مشاريع أحمد علي الكمال، بما فيها منصات ويب، تطبيقات موبايل، ومشاريع تفاعلية ثلاثية الأبعاد.">
-    <meta property="og:image" content="./assets/images/og-banner.jpg">
+    <meta property="og:url" content="https://ahmad-alkmal.is-a-fullstack.dev/projects.html">
+    <meta property="og:title" content="Projects | Ahmed Ali Al-Kamal">
+    <meta property="og:description" content="Production platforms, Odoo 17 ERP modules, and independent engineering projects by Ahmed Ali Al-Kamal.">
+    <meta property="og:image" content="https://ahmad-alkmal.is-a-fullstack.dev/assets/images/og-banner.png">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="المشاريع | محفظة أحمد علي الكمال">
-    <meta name="twitter:description" content="استكشف مشاريع أحمد علي الكمال.">
+    <meta name="twitter:title" content="Projects | Ahmed Ali Al-Kamal">
+    <meta name="twitter:description" content="Production platforms, Odoo 17 ERP modules, and independent engineering projects.">
+    <meta name="twitter:image" content="https://ahmad-alkmal.is-a-fullstack.dev/assets/images/og-banner.png">
 
-    <title>المشاريع | أحمد علي الكمال</title>
-    <link rel="icon" type="image/svg+xml" href="./assets/images/logo-mark.svg">
+    <title>Projects | Ahmed Ali Al-Kamal</title>
+    <link rel="icon" type="image/svg+xml" href="./assets/images/favicon.svg">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="./assets/css/style.css">
 </head>
 <body>
+    <a href="#main-content" class="skip-link" data-i18n="a11y.skip">Skip to main content</a>
+
     <noscript>
-        <div style="text-align:center;padding:2rem;background:#fef3c7;color:#92400e;font-family:sans-serif;">
-            <p><strong>JavaScript غير مفعّل.</strong> المشاريع تُحمّل بشكل ديناميكي، يرجى تفعيل JavaScript لمشاهدتها.</p>
+        <div class="noscript-banner">
+            <p>JavaScript is disabled. Project cards are loaded dynamically from projects.json; please enable JavaScript to view them.</p>
         </div>
     </noscript>
-    <div class="page-shell">
-        <div class="blob-container">
-            <div class="blob blob-1"></div>
-            <div class="blob blob-2"></div>
-        </div>
 
-        <nav class="site-header glass with-border">
-            <div class="container-wide">
-                <div class="nav-bar">
-                    <a href="index.html" class="brand text-gradient outfit-font">AA.</a>
+    <div class="page-shell">
+        <header class="site-header">
+            <div class="container">
+                <nav class="nav-bar" aria-label="Primary">
+                    <a href="index.html" class="brand" aria-label="Ahmed Ali Al-Kamal Home">
+                        <img src="./assets/images/logo-mark.svg" alt="" class="brand-mark" width="32" height="32">
+                        <span class="brand-text" dir="ltr">Ahmed Al-Kamal</span>
+                    </a>
 
                     <div class="nav-links">
-                        <a href="index.html#about" class="nav-link" data-i18n="nav.about">من أنا</a>
-                        <a href="index.html#skills" class="nav-link" data-i18n="nav.skills">المهارات</a>
-                        <a href="projects.html" class="nav-link is-active" data-i18n="nav.projects">المشاريع</a>
-                        <a href="index.html#contact" class="nav-link" data-i18n="nav.contact">تواصل</a>
+                        <a href="index.html#experience" class="nav-link" data-i18n="nav.experience">Experience</a>
+                        <a href="projects.html" class="nav-link is-active" data-i18n="nav.projects">Projects</a>
+                        <a href="index.html#skills" class="nav-link" data-i18n="nav.skills">Skills</a>
+                        <a href="index.html#education" class="nav-link" data-i18n="nav.education">Education</a>
+                        <a href="index.html#contact" class="nav-link" data-i18n="nav.contact">Contact</a>
                     </div>
 
                     <div class="nav-actions">
-                        <button id="lang-toggle" class="theme-toggle" aria-label="Switch language">EN</button>
-                        <button id="theme-toggle" class="theme-toggle" aria-label="تبديل الوضع">
-                            <svg id="theme-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor"></svg>
+                        <a href="docs/Ahmed-Al-Kamal-Resume.pdf" target="_blank" rel="noopener noreferrer" class="nav-cv-link" data-i18n="nav.resume">Resume</a>
+                        <button id="lang-toggle" class="icon-btn lang-btn" type="button" aria-label="التبديل إلى العربية">العربية</button>
+                        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle color theme">
+                            <svg id="theme-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"></svg>
                         </button>
-                        <button id="mobile-menu-button" class="menu-toggle" aria-label="فتح القائمة">
-                            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <button id="mobile-menu-button" class="icon-btn menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+                            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
                             </svg>
                         </button>
                     </div>
-                </div>
+                </nav>
             </div>
 
-            <div id="mobile-menu" class="mobile-menu glass hidden">
-                <div class="mobile-menu-inner">
-                    <a href="index.html#about" class="mobile-link" data-i18n="nav.about">من أنا</a>
-                    <a href="index.html#skills" class="mobile-link" data-i18n="nav.skills">المهارات</a>
-                    <a href="projects.html" class="mobile-link is-active" data-i18n="nav.projects">المشاريع</a>
-                    <a href="index.html#contact" class="mobile-link" data-i18n="nav.contact">تواصل</a>
+            <div id="mobile-menu" class="mobile-menu hidden" role="region" aria-label="Mobile navigation">
+                <div class="container mobile-menu-inner">
+                    <a href="index.html#experience" class="mobile-link" data-i18n="nav.experience">Experience</a>
+                    <a href="projects.html" class="mobile-link is-active" data-i18n="nav.projects">Projects</a>
+                    <a href="index.html#skills" class="mobile-link" data-i18n="nav.skills">Skills</a>
+                    <a href="index.html#education" class="mobile-link" data-i18n="nav.education">Education</a>
+                    <a href="index.html#contact" class="mobile-link" data-i18n="nav.contact">Contact</a>
+                    <a href="docs/Ahmed-Al-Kamal-Resume.pdf" target="_blank" rel="noopener noreferrer" class="mobile-link" data-i18n="nav.resume">Resume (PDF)</a>
                 </div>
-            </div>
-        </nav>
-
-        <header class="page-header reveal">
-            <div class="container-narrow">
-                <h1 class="outfit-font"><span class="text-gradient" data-i18n="projects.title">مشاريعي</span></h1>
-                <p class="header-text" data-i18n="projects.subtitle">
-                    مجموعة من الأعمال التي أنشأتها، من منصات ويب متكاملة إلى تطبيقات موبايل تفاعلية ومشاريع ثلاثية الأبعاد.
-                </p>
             </div>
         </header>
 
-        <section class="projects-section">
-            <div class="container-wide">
-                <div class="projects-grid" id="projects-container">
-                    <!-- Loading skeleton -->
-                    <div class="project-card skeleton-card" aria-hidden="true">
-                        <div class="project-cover cover-blue"><h3>&nbsp;</h3></div>
-                        <div class="project-body">
-                            <div class="skeleton-line"></div>
-                            <div class="skeleton-line short"></div>
-                        </div>
+        <main id="main-content">
+            <section class="page-header">
+                <div class="container">
+                    <span class="section-kicker" data-i18n="projectsPage.kicker">PROJECT ARCHIVE</span>
+                    <h1 class="page-title" data-i18n="projectsPage.title">Engineering &amp; Production Projects</h1>
+                    <p class="page-subtitle" data-i18n="projectsPage.subtitle">
+                        Live commercial platforms, Odoo 17 ERP modules, full-stack applications, and independent systems &amp; 3D engineering projects.
+                    </p>
+
+                    <div class="filter-bar" role="group" aria-label="Filter projects by category">
+                        <button type="button" class="filter-btn is-active" data-filter="all" data-i18n="filter.all">All</button>
+                        <button type="button" class="filter-btn" data-filter="production" data-i18n="filter.production">Production</button>
+                        <button type="button" class="filter-btn" data-filter="erp" data-i18n="filter.erp">Odoo ERP</button>
+                        <button type="button" class="filter-btn" data-filter="fullstack" data-i18n="filter.fullstack">Full-Stack &amp; Mobile</button>
+                        <button type="button" class="filter-btn" data-filter="independent" data-i18n="filter.independent">Independent &amp; 3D</button>
                     </div>
-                    <div class="project-card skeleton-card" aria-hidden="true">
-                        <div class="project-cover cover-indigo"><h3>&nbsp;</h3></div>
-                        <div class="project-body">
-                            <div class="skeleton-line"></div>
-                            <div class="skeleton-line short"></div>
-                        </div>
-                    </div>
-                    <div class="project-card skeleton-card" aria-hidden="true">
-                        <div class="project-cover cover-teal"><h3>&nbsp;</h3></div>
-                        <div class="project-body">
-                            <div class="skeleton-line"></div>
-                            <div class="skeleton-line short"></div>
-                        </div>
-                    </div>
-                    <!-- Projects will be loaded dynamically from projects.json -->
                 </div>
-            </div>
-        </section>
+            </section>
+
+            <section class="section projects-archive">
+                <div class="container">
+                    <div id="projects-container" class="projects-grid">
+                        <div class="project-card skeleton-card" aria-hidden="true">
+                            <div class="skeleton-line short"></div>
+                            <div class="skeleton-line"></div>
+                            <div class="skeleton-line"></div>
+                        </div>
+                        <div class="project-card skeleton-card" aria-hidden="true">
+                            <div class="skeleton-line short"></div>
+                            <div class="skeleton-line"></div>
+                            <div class="skeleton-line"></div>
+                        </div>
+                        <div class="project-card skeleton-card" aria-hidden="true">
+                            <div class="skeleton-line short"></div>
+                            <div class="skeleton-line"></div>
+                            <div class="skeleton-line"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
 
         <footer class="site-footer" id="site-footer">
             <!-- Rendered by JS -->

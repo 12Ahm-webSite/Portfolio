@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ahmad-alkmal.is-a-fullstack.dev/sitemap.xml
