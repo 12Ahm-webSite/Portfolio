@@ -1,50 +1,51 @@
 [
   {
-    "id": "shaheq",
-    "featured": true,
-    "category": "production",
+    "id": "taknikat",
+    "featured": false,
+    "category": "freelance",
     "badge": {
-      "en": "Production • Remote",
-      "ar": "إنتاج فعلي • عن بُعد"
+      "en": "Freelance • Independent",
+      "ar": "عمل حر • مستقل"
     },
     "title": {
-      "en": "Shaheq Platform",
+      "en": "Taknikat",
+      "ar": "منصة تكنيكات (Taknikat)"
+    },
+    "subtitle": {
+      "en": "Independent Software Engineer & Project Lead",
+      "ar": "مهندس برمجيات مستقل ومسؤول تقني للمشروع"
+    },
+    "description": {
+      "en": "Solely responsible for technical execution, development, and ongoing maintenance of a bilingual photography community and marketplace platform (services, products, events, and social feed), covering both web and mobile applications.",
+      "ar": "المسؤول الوحيد عن التنفيذ والتطوير والصيانة المستمرة لمنصة مجتمعية وسوق متكامل للمصورين والفعاليات ثنائية اللغة (خدمات، منتجات، فعاليات، ومنشورات)، عبر الويب وتطبيق الموبايل."
+    },
+    "tags": ["Full-Stack", "Mobile App", "REST APIs", "Real-Time Sync"],
+    "websiteLink": "https://www.taknikat.com/",
+    "githubLink": "https://github.com/12Ahm-webSite/Tknikat-main"
+  },
+  {
+    "id": "shaheq",
+    "featured": false,
+    "category": "freelance",
+    "badge": {
+      "en": "Freelance • Collaborative",
+      "ar": "عمل حر • تعاوني"
+    },
+    "title": {
+      "en": "Shaheq",
       "ar": "منصة شاهق (Shaheq)"
     },
     "subtitle": {
-      "en": "Adventure Tourism & Booking System",
-      "ar": "نظام حجوزات وسياحة مغامرات"
+      "en": "Software Engineer (Two-Developer Team)",
+      "ar": "مهندس برمجيات (فريق ثنائي تعاوني)"
     },
     "description": {
-      "en": "Owned the complete technical lifecycle of a live booking and tourism platform. Built backend logic and administrative dashboards with Laravel and Laravel Nova, managed database operations, integrated electronic payment gateways and automated WhatsApp transactional notifications, and handled production deployments and bilingual SEO.",
-      "ar": "تولّيت دورة الحياة التقنية الكاملة لمنصة حجوزات وسياحة عاملة في بيئة الإنتاج. طوّرت منطق الخلفية ولوحات الإدارة عبر Laravel و Laravel Nova، وأدرت قواعد البيانات، وربطت بوابات الدفع الإلكتروني وإشعارات واتساب الآلية، مع إدارة النشر على الخادم وتحسين محركات البحث ثنائي اللغة واستقرار المنصة."
+      "en": "Worked collaboratively alongside another developer on an adventure tourism and booking platform (currently displaying a Coming Soon page at shaheq.cloud), contributing to Laravel/Nova backend logic, database operations, payment gateways, and WhatsApp notifications.",
+      "ar": "عمل تعاوني مع مبرمج آخر ضمن فريق ثنائي دون تقسيم قيادي على منصة سياحة وحجوزات (تعرض حالياً صفحة قريباً على shaheq.cloud)، مع المساهمة في منطق Laravel/Nova وقواعد البيانات وبوابات الدفع وإشعارات واتساب."
     },
-    "tags": ["Laravel", "Laravel Nova", "MySQL", "Payment Gateways", "WhatsApp API", "SEO"],
+    "tags": ["Laravel", "Laravel Nova", "MySQL", "Payment Gateways", "WhatsApp API"],
     "websiteLink": "https://shaheq.cloud/",
     "githubLink": "https://github.com/shaheq2026/shaheq_website"
-  },
-  {
-    "id": "taknikat",
-    "featured": true,
-    "category": "production",
-    "badge": {
-      "en": "Production • Remote",
-      "ar": "إنتاج فعلي • عن بُعد"
-    },
-    "title": {
-      "en": "Taknikat Platform",
-      "ar": "منصة تقنيات (Taknikat)"
-    },
-    "subtitle": {
-      "en": "Web & Mobile Ecosystem",
-      "ar": "منظومة ويب وتطبيق موبايل"
-    },
-    "description": {
-      "en": "Developed, maintained, and managed both the web platform and mobile application, ensuring reliable API communication and real-time data synchronization. Delivered features end-to-end across the stack, improved UI/UX responsiveness, and resolved production issues.",
-      "ar": "طوّرت وأدرت منصة الويب وتطبيق الموبايل مع ضمان موثوقية التواصل عبر الـ API والمزامنة الفورية للبيانات. نفّذت الميزات عبر كامل الطبقات البرمجية، وحسّنت استجابة الواجهات وتجربة المستخدم، وعالجت أعطال بيئة الإنتاج."
-    },
-    "tags": ["Full-Stack", "Mobile App", "REST APIs", "Real-Time Sync", "JavaScript"],
-    "githubLink": "https://github.com/12Ahm-webSite/Tknikat-main"
   },
   {
     "id": "odoo-erp",
@@ -93,8 +94,8 @@
       "ar": "منصة لتكوين فرق المطورين وإدارة المهام"
     },
     "description": {
-      "en": "Engineered a full-stack team-matching platform with Django, PostgreSQL, and React JS featuring task management, real-time chat, role-based access control (RBAC), and star-rating profiles.",
-      "ar": "طوّرت منصة متكاملة لتكوين فرق المطورين باستخدام Django و PostgreSQL و React JS، تتضمن إدارة المهام، والمحادثة الفورية، والتحكم بالصلاحيات حسب الدور (RBAC)، وملفات تعريف بنظام التقييم."
+      "en": "Academic graduation project: a full-stack team-matching platform built with Django, PostgreSQL, and React JS featuring task management, real-time chat, role-based access control (RBAC), and star-rating profiles.",
+      "ar": "مشروع التخرج الأكاديمي: منصة متكاملة لتكوين فرق المطورين باستخدام Django و PostgreSQL و React JS، تتضمن إدارة المهام، والمحادثة الفورية، والتحكم بالصلاحيات حسب الدور (RBAC)، وملفات تعريف بنظام التقييم."
     },
     "tags": ["Django", "PostgreSQL", "React JS", "RBAC", "Real-Time Chat"],
     "websiteLink": "https://loom-weg1.onrender.com/",
@@ -117,8 +118,8 @@
       "ar": "محرك بحث وتحليل بذور ماينكرافت"
     },
     "description": {
-      "en": "Independent web platform bridging a native C/Cubiomes seed analysis engine compiled to WebAssembly with a Next.js frontend, enabling high-speed client-side world generation analysis directly in the browser.",
-      "ar": "مشروع مستقل يربط محرك تحليل البذور الأصلي المكتوب بلغة C و Cubiomes والمُصرّف إلى WebAssembly مع واجهة Next.js، مما يتيح تحليل وتوليد العوالم بسرعة عالية مباشرة داخل المتصفح."
+      "en": "Independent personal project bridging a native C/Cubiomes seed analysis engine compiled to WebAssembly with a Next.js frontend, enabling high-speed client-side world generation analysis directly in the browser.",
+      "ar": "مشروع شخصي مستقل يربط محرك تحليل البذور الأصلي المكتوب بلغة C و Cubiomes والمُصرّف إلى WebAssembly مع واجهة Next.js، مما يتيح تحليل وتوليد العوالم بسرعة عالية مباشرة داخل المتصفح."
     },
     "tags": ["C", "Cubiomes", "WebAssembly", "Next.js", "TypeScript"],
     "websiteLink": "https://seedlens.is-cool.dev/"
